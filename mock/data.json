@@ -1,0 +1,546 @@
+{
+  "leads": [
+    {
+      "id": 1,
+      "status": "new",
+      "sub_status": "new",
+      "source": "google",
+      "created_at": "2024-01-15T10:30:00Z",
+      "updated_at": "2024-01-15T14:20:00Z",
+      "client": {
+        "id": 1,
+        "name": "Ahmed Al Mansouri",
+        "email": "ahmed@example.com",
+        "mobile_number": "501234567",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 1,
+        "name": "Marina Heights",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "Interested in 2BR apartment"
+    },
+    {
+      "id": 2,
+      "status": "contacted",
+      "sub_status": "details_shared",
+      "source": "facebook",
+      "created_at": "2024-01-14T09:15:00Z",
+      "updated_at": "2024-01-16T11:00:00Z",
+      "client": {
+        "id": 2,
+        "name": "Maria Santos",
+        "email": "maria@example.com",
+        "mobile_number": "551234567",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 2,
+        "name": "Palm Residences",
+        "builder": "Nakheel"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": null
+    },
+    {
+      "id": 3,
+      "status": "qualified",
+      "sub_status": "budget_confirmed",
+      "source": "instagram",
+      "created_at": "2024-01-13T14:20:00Z",
+      "updated_at": "2024-01-17T09:30:00Z",
+      "client": {
+        "id": 3,
+        "name": "Rajesh Kumar",
+        "email": "rajesh@example.com",
+        "mobile_number": "521234567",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 3,
+        "name": "Downtown Plaza",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": "Looking for investment property"
+    },
+    {
+      "id": 4,
+      "status": "meeting_scheduled",
+      "sub_status": "site_visit_planned",
+      "source": "referral",
+      "created_at": "2024-01-12T11:45:00Z",
+      "updated_at": "2024-01-18T15:00:00Z",
+      "client": {
+        "id": 4,
+        "name": "Emily Chen",
+        "email": "emily@example.com",
+        "mobile_number": "561234567",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 4,
+        "name": "Creek Towers",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "Prefers high floor with creek view"
+    },
+    {
+      "id": 5,
+      "status": "hot",
+      "sub_status": "ready_to_book",
+      "source": "direct",
+      "created_at": "2024-01-11T08:00:00Z",
+      "updated_at": "2024-01-19T12:30:00Z",
+      "client": {
+        "id": 5,
+        "name": "Mohammed Ali",
+        "email": "mohammed@example.com",
+        "mobile_number": "501234568",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 5,
+        "name": "Business Bay Central",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": "Very interested, needs financing details"
+    },
+    {
+      "id": 6,
+      "status": "new",
+      "sub_status": "new",
+      "source": "google",
+      "created_at": "2024-01-10T16:30:00Z",
+      "updated_at": "2024-01-10T16:30:00Z",
+      "client": {
+        "id": 6,
+        "name": "Sarah Williams",
+        "email": null,
+        "mobile_number": "551234568",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 1,
+        "name": "Marina Heights",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": null
+    },
+    {
+      "id": 7,
+      "status": "contacted",
+      "sub_status": "follow_up_scheduled",
+      "source": "facebook",
+      "created_at": "2024-01-09T13:15:00Z",
+      "updated_at": "2024-01-20T10:00:00Z",
+      "client": {
+        "id": 7,
+        "name": "David Brown",
+        "email": "david@example.com",
+        "mobile_number": "521234568",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 2,
+        "name": "Palm Residences",
+        "builder": "Nakheel"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "Interested in beachfront units"
+    },
+    {
+      "id": 8,
+      "status": "meeting_done",
+      "sub_status": "proposal_sent",
+      "source": "instagram",
+      "created_at": "2024-01-08T10:00:00Z",
+      "updated_at": "2024-01-21T14:45:00Z",
+      "client": {
+        "id": 8,
+        "name": "Fatima Hassan",
+        "email": "fatima@example.com",
+        "mobile_number": "561234568",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 3,
+        "name": "Downtown Plaza",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": "Needs 3BR, family moving from abroad"
+    },
+    {
+      "id": 9,
+      "status": "booking_done",
+      "sub_status": "payment_received",
+      "source": "referral",
+      "created_at": "2024-01-07T09:30:00Z",
+      "updated_at": "2024-01-22T11:20:00Z",
+      "client": {
+        "id": 9,
+        "name": "James Wilson",
+        "email": "james@example.com",
+        "mobile_number": "501234569",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 4,
+        "name": "Creek Towers",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": "Booked unit 2304"
+    },
+    {
+      "id": 10,
+      "status": "qualified",
+      "sub_status": "documents_verified",
+      "source": "direct",
+      "created_at": "2024-01-06T15:45:00Z",
+      "updated_at": "2024-01-23T09:00:00Z",
+      "client": {
+        "id": 10,
+        "name": "Priya Sharma",
+        "email": "priya@example.com",
+        "mobile_number": "551234569",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 5,
+        "name": "Business Bay Central",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "First time buyer, needs guidance"
+    },
+    {
+      "id": 11,
+      "status": "new",
+      "sub_status": "new",
+      "source": "google",
+      "created_at": "2024-01-05T12:00:00Z",
+      "updated_at": "2024-01-05T12:00:00Z",
+      "client": {
+        "id": 11,
+        "name": "Omar Abdullah",
+        "email": "omar@example.com",
+        "mobile_number": "521234569",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 1,
+        "name": "Marina Heights",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": null
+    },
+    {
+      "id": 12,
+      "status": "contacted",
+      "sub_status": "details_shared",
+      "source": "facebook",
+      "created_at": "2024-01-04T14:30:00Z",
+      "updated_at": "2024-01-24T16:00:00Z",
+      "client": {
+        "id": 12,
+        "name": "Lisa Anderson",
+        "email": "lisa@example.com",
+        "mobile_number": "561234569",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 2,
+        "name": "Palm Residences",
+        "builder": "Nakheel"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": "Looking for studio apartment"
+    },
+    {
+      "id": 13,
+      "status": "hot",
+      "sub_status": "negotiating_price",
+      "source": "instagram",
+      "created_at": "2024-01-03T11:15:00Z",
+      "updated_at": "2024-01-25T13:30:00Z",
+      "client": {
+        "id": 13,
+        "name": "Khalid Mohammed",
+        "email": "khalid@example.com",
+        "mobile_number": "501234570",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 3,
+        "name": "Downtown Plaza",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "Wants discount on early payment"
+    },
+    {
+      "id": 14,
+      "status": "meeting_scheduled",
+      "sub_status": "site_visit_planned",
+      "source": "referral",
+      "created_at": "2024-01-02T09:00:00Z",
+      "updated_at": "2024-01-26T10:15:00Z",
+      "client": {
+        "id": 14,
+        "name": "Anna Kowalski",
+        "email": "anna@example.com",
+        "mobile_number": "551234570",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 4,
+        "name": "Creek Towers",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": "Visiting from Poland, limited time"
+    },
+    {
+      "id": 15,
+      "status": "qualified",
+      "sub_status": "budget_confirmed",
+      "source": "direct",
+      "created_at": "2024-01-01T16:20:00Z",
+      "updated_at": "2024-01-27T11:45:00Z",
+      "client": {
+        "id": 15,
+        "name": "Michael Lee",
+        "email": "michael@example.com",
+        "mobile_number": "521234570",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 5,
+        "name": "Business Bay Central",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": "Corporate relocation"
+    },
+    {
+      "id": 16,
+      "status": "new",
+      "sub_status": "new",
+      "source": "google",
+      "created_at": "2023-12-31T13:00:00Z",
+      "updated_at": "2023-12-31T13:00:00Z",
+      "client": {
+        "id": 16,
+        "name": "Aisha Rahman",
+        "email": null,
+        "mobile_number": "561234570",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 1,
+        "name": "Marina Heights",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": null
+    },
+    {
+      "id": 17,
+      "status": "contacted",
+      "sub_status": "follow_up_scheduled",
+      "source": "facebook",
+      "created_at": "2023-12-30T10:30:00Z",
+      "updated_at": "2024-01-28T14:00:00Z",
+      "client": {
+        "id": 17,
+        "name": "Robert Taylor",
+        "email": "robert@example.com",
+        "mobile_number": "501234571",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 2,
+        "name": "Palm Residences",
+        "builder": "Nakheel"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": "Interested in penthouses"
+    },
+    {
+      "id": 18,
+      "status": "meeting_done",
+      "sub_status": "proposal_sent",
+      "source": "instagram",
+      "created_at": "2023-12-29T15:45:00Z",
+      "updated_at": "2024-01-29T09:30:00Z",
+      "client": {
+        "id": 18,
+        "name": "Yuki Tanaka",
+        "email": "yuki@example.com",
+        "mobile_number": "551234571",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 3,
+        "name": "Downtown Plaza",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 3,
+        "name": "Ahmed Hassan",
+        "email": "ahmed@company.com"
+      },
+      "comments": "Japanese expat, needs furnished unit"
+    },
+    {
+      "id": 19,
+      "status": "hot",
+      "sub_status": "ready_to_book",
+      "source": "referral",
+      "created_at": "2023-12-28T08:15:00Z",
+      "updated_at": "2024-01-30T12:00:00Z",
+      "client": {
+        "id": 19,
+        "name": "Sophie Martin",
+        "email": "sophie@example.com",
+        "mobile_number": "521234571",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 4,
+        "name": "Creek Towers",
+        "builder": "Emaar Properties"
+      },
+      "agent": {
+        "id": 1,
+        "name": "Sarah Johnson",
+        "email": "sarah@company.com"
+      },
+      "comments": "Cash buyer, wants quick closure"
+    },
+    {
+      "id": 20,
+      "status": "booking_done",
+      "sub_status": "payment_received",
+      "source": "direct",
+      "created_at": "2023-12-27T11:00:00Z",
+      "updated_at": "2024-01-31T15:30:00Z",
+      "client": {
+        "id": 20,
+        "name": "Hassan Ibrahim",
+        "email": "hassan@example.com",
+        "mobile_number": "561234571",
+        "dial_code": "+971"
+      },
+      "project": {
+        "id": 5,
+        "name": "Business Bay Central",
+        "builder": "Damac"
+      },
+      "agent": {
+        "id": 2,
+        "name": "John Smith",
+        "email": "john@company.com"
+      },
+      "comments": "Booked unit 1205, investment property"
+    }
+  ],
+  "projects": [
+    { "id": 1, "name": "Marina Heights", "builder": "Emaar Properties" },
+    { "id": 2, "name": "Palm Residences", "builder": "Nakheel" },
+    { "id": 3, "name": "Downtown Plaza", "builder": "Damac" },
+    { "id": 4, "name": "Creek Towers", "builder": "Emaar Properties" },
+    { "id": 5, "name": "Business Bay Central", "builder": "Damac" }
+  ],
+  "agents": [
+    { "id": 1, "name": "Sarah Johnson", "email": "sarah@company.com" },
+    { "id": 2, "name": "John Smith", "email": "john@company.com" },
+    { "id": 3, "name": "Ahmed Hassan", "email": "ahmed@company.com" }
+  ],
+  "sources": ["google", "facebook", "instagram", "referral", "direct"],
+  "statuses": [
+    { "value": "new", "label": "New" },
+    { "value": "contacted", "label": "Contacted" },
+    { "value": "qualified", "label": "Qualified" },
+    { "value": "meeting_scheduled", "label": "Meeting Scheduled" },
+    { "value": "meeting_done", "label": "Meeting Done" },
+    { "value": "hot", "label": "Hot" },
+    { "value": "booking_done", "label": "Booking Done" }
+  ]
+}
