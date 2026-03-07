@@ -1,97 +1,272 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Real Estate CRM Mobile Application
 
-# Getting Started
+A cross-platform mobile application for managing real estate leads built with React Native, TypeScript, and modern best practices.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 📱 Features
 
-## Step 1: Start Metro
+- **Authentication**: Email + OTP login with secure token storage
+- **Lead Management**: View, search, filter, and sort leads
+- **Lead Details**: Complete lead information with status updates and comments
+- **Add New Leads**: Form validation with comprehensive input fields
+- **Quick Actions**: Call, WhatsApp, and Email integration
+- **Pagination**: Efficient data loading with pull-to-refresh
+- **Offline Storage**: AsyncStorage for authentication persistence
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 🎯 Screens
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### 1. Login Screen
+- Email validation
+- 4-digit OTP verification (use `1234` for testing)
+- Secure token storage
+- Loading states and error handling
 
-```sh
-# Using npm
-npm start
+### 2. Leads List Screen
+- Paginated list (20 leads per page)
+- Pull-to-refresh functionality
+- Search by client name or mobile number
+- Filter by status
+- Sort by created date (ascending/descending)
+- Floating action button to add new leads
 
-# OR using Yarn
-yarn start
+### 3. Lead Detail Screen
+- Complete lead information display
+- Status update dropdown
+- Add/view comments
+- Quick action buttons (Call, WhatsApp, Email)
+- Timeline information
+
+### 4. Add Lead Screen
+- Form validation with react-hook-form + yup
+- Required fields: Name, Mobile, Project, Source, Assignee
+- Optional field: Email
+- Success/error feedback
+
+## 🛠️ Tech Stack
+
+- **Framework**: React Native 0.84.1
+- **Language**: TypeScript
+- **Navigation**: React Navigation v6
+- **State Management**: Context API with useReducer
+- **Form Handling**: React Hook Form + Yup validation
+- **Storage**: AsyncStorage
+- **UI Components**: Custom components with consistent styling
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── Button.tsx
+│   ├── Input.tsx
+│   ├── LeadCard.tsx
+│   └── Picker.tsx
+├── screens/            # Screen components
+│   ├── LoginScreen.tsx
+│   ├── LeadsListScreen.tsx
+│   ├── LeadDetailScreen.tsx
+│   └── AddLeadScreen.tsx
+├── navigation/         # Navigation configuration
+│   └── AppNavigator.tsx
+├── services/          # API services
+│   └── api.ts
+├── store/            # State management
+│   └── AuthContext.tsx
+├── types/            # TypeScript definitions
+│   └── index.ts
+├── utils/            # Helper functions
+│   └── helpers.ts
+└── constants/        # App constants
+
+mock/
+└── data.json         # Mock data (20 leads)
 ```
 
-## Step 2: Build and run your app
+## 🚀 Getting Started
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Prerequisites
 
-### Android
+- Node.js >= 22.11.0
+- React Native development environment set up
+- For iOS: Xcode and CocoaPods
+- For Android: Android Studio and SDK
 
-```sh
-# Using npm
-npm run android
+### Installation
 
-# OR using Yarn
-yarn android
+1. **Clone the repository**
+```bash
+git clone <repository-url>
+cd DemoProject
 ```
 
-### iOS
+2. **Install dependencies**
+```bash
+npm install
+```
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
+3. **iOS Setup** (macOS only)
+```bash
+cd ios
 bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
 bundle exec pod install
+cd ..
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+### Running the App
 
-```sh
-# Using npm
+#### Android
+```bash
+npm run android
+```
+
+#### iOS
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+#### Start Metro Bundler
+```bash
+npm start
+```
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+## 🔐 Test Credentials
 
-## Step 3: Modify your app
+- **Email**: Any valid email format (e.g., `test@example.com`)
+- **OTP**: `1234`
 
-Now that you have successfully run the app, let's make changes!
+## 📊 Mock Data
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+The application uses mock data from `mock/data.json` with:
+- 20 sample leads
+- 5 projects
+- 3 agents
+- 5 sources
+- 7 status types
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+## 🏗️ Architecture Decisions
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+### State Management
+- **Context API with useReducer**: Chosen for authentication state management due to simplicity and built-in React support
+- Avoids Redux overhead for this application size
+- Easy to test and maintain
 
-## Congratulations! :tada:
+### Form Handling
+- **React Hook Form + Yup**: Industry-standard combination for form validation
+- Minimal re-renders
+- Declarative validation schema
+- TypeScript support
 
-You've successfully run and modified your React Native App. :partying_face:
+### Navigation
+- **React Navigation**: Most popular and well-maintained navigation library
+- Native stack navigator for performance
+- Type-safe navigation with TypeScript
 
-### Now what?
+### API Service
+- **Mock API Service**: Simulates real API with delays
+- Easy to replace with actual API endpoints
+- Centralized data management
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### Component Design
+- **Atomic Design Principles**: Small, reusable components
+- Consistent styling with StyleSheet
+- Props interface for type safety
 
-# Troubleshooting
+## 🎨 Design Patterns
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+- **Container/Presentational Pattern**: Screens handle logic, components handle UI
+- **Custom Hooks**: Reusable logic extraction (useAuth)
+- **Composition**: Building complex UIs from simple components
+- **Single Responsibility**: Each component has one clear purpose
 
-# Learn More
+## ✅ Features Implemented
 
-To learn more about React Native, take a look at the following resources:
+- ✅ Authentication with OTP
+- ✅ Secure token storage
+- ✅ Lead listing with pagination
+- ✅ Search functionality
+- ✅ Filter by status
+- ✅ Sort by date
+- ✅ Pull-to-refresh
+- ✅ Lead detail view
+- ✅ Status updates
+- ✅ Comments system
+- ✅ Quick actions (Call, WhatsApp, Email)
+- ✅ Add new lead with validation
+- ✅ TypeScript strict typing
+- ✅ Clean architecture
+- ✅ Responsive design
+- ✅ Loading states
+- ✅ Error handling
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+## 📱 Screenshots
+
+[Add screenshots here after running the app]
+
+## 🧪 Testing
+
+Run tests:
+```bash
+npm test
+```
+
+## 🔧 Troubleshooting
+
+### Metro Bundler Issues
+```bash
+npm start -- --reset-cache
+```
+
+### iOS Build Issues
+```bash
+cd ios
+pod deintegrate
+pod install
+cd ..
+```
+
+### Android Build Issues
+```bash
+cd android
+./gradlew clean
+cd ..
+```
+
+## 📝 Assumptions Made
+
+1. **Authentication**: Mock OTP system (production would use real OTP service)
+2. **API**: All API calls are mocked with simulated delays
+3. **Data Persistence**: Leads are stored in memory (production would use backend)
+4. **Offline Support**: Basic token storage only (full offline mode not implemented)
+5. **Permissions**: Assumes user grants phone/email permissions
+
+## 🚀 Future Enhancements
+
+- Unit and integration tests
+- Dark mode support
+- Offline data synchronization
+- Push notifications
+- Lead analytics dashboard
+- Export functionality
+- Advanced filtering options
+- Image upload for leads
+- Document attachments
+
+## 📄 License
+
+This project is created for assessment purposes.
+
+## 👨‍💻 Developer Notes
+
+- All TypeScript types are properly defined
+- No `any` types used
+- Components are fully typed
+- Error boundaries can be added for production
+- Performance optimizations applied (FlatList, memo where needed)
+- Accessibility labels can be added for better a11y support
+
+## 📞 Support
+
+For issues or questions, please create an issue in the repository.
+
+---
+
+**Built with ❤️ using React Native**
