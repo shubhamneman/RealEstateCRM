@@ -30,3 +30,38 @@ export interface Lead {
   agent: Agent;
   comments: string | null;
 }
+
+export interface LeadFilters {
+  status?: string;
+  search?: string;
+  page?: number;
+  per_page?: number;
+  sort_by?: 'created_at' | 'client_name';
+  sort_order?: 'asc' | 'desc';
+}
+
+export interface PaginatedResponse<T> {
+  data: T[];
+  pagination: {
+    current_page: number;
+    total_pages: number;
+    total_count: number;
+    next_page: number | null;
+    prev_page: number | null;
+  };
+}
+
+export interface CreateLeadPayload {
+  client_name: string;
+  mobile_number: string;
+  dial_code: string;
+  email?: string;
+  project_id: number;
+  source: string;
+  assignee_email: string;
+}
+
+export interface StatusOption {
+  value: string;
+  label: string;
+}
